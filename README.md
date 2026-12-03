@@ -30,7 +30,7 @@ cameron_harding/
 ├── index.html                  # Main responsive web portfolio (links to photos/web/)
 ├── portfolio_standalone.html   # 100% self-contained single-file edition (Base64 embedded)
 ├── index_external.html         # Backup copy of the modular web version
-├── photos/                     # 75+ original high-resolution photo masters
+├── photos/                     # 90+ original high-resolution photo masters
 │   └── web/                    # Web-optimized companion images (LANCZOS, max 1400px)
 └── README.md
 ```
@@ -41,7 +41,7 @@ cameron_harding/
 
 - **Hero Showcase**: Featured lead portrait, location badge, live booking availability, and key measurements.
 - **Dynamic Vital Statistics**: Interactive toggle between **Metric (cm/EU)** and **Imperial (inches/UK)**.
-- **Full 77-Photo Gallery**: Filterable across *All Works*, *Runway & High Fashion*, *Commercial & Lifestyle*, *Fitness & Activewear*, and *Digitals & Polaroids*.
+- **Full 94-Photo Gallery**: Filterable across *All Works*, *Runway & High Fashion*, *Commercial & Lifestyle*, *Fitness & Activewear*, and *Digitals & Polaroids*.
 - **Interactive Lightbox Carousel**: Full-screen preview with Previous/Next navigation, arrow keys (`←`/`→`/`Esc`), live counter, and raw master downloads.
 - **Agency Digitals & Polaroids**: Raw, unretouched scouting shots for agency casting desks.
 - **Official Digital Comp Card**: 4-photo composite sheet with verified measurements and dedicated `@media print` CSS for one-click PDF export or printing.

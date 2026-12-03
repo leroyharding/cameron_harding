@@ -1,6 +1,6 @@
 # Cameron Harding Model Portfolio — Session Summary & Context Guide
 
-**Generated Date**: 2026-11-12  
+**Generated Date**: 2026-12-03  
 **Project**: Cameron Harding Official Model Portfolio & Business Card Suite  
 **Workspace Path**: `C:\Users\leroy\Desktop\Antigravity apps\cameron harding`  
 
@@ -52,8 +52,8 @@ cameron_harding/
 ├── README.md                   # Public GitHub documentation with deployment guide
 ├── SESSION_SUMMARY.md          # Session restore guide for next assistant session
 ├── .gitignore                  # Ignores temp files (.bat, scratch data)
-└── photos/                     # 75+ original master photo files (~150 MB)
-    └── web/                    # 75+ web-optimized images (LANCZOS, max 1400px)
+└── photos/                     # 90+ original master photo files (~165 MB)
+    └── web/                    # 90+ web-optimized images (LANCZOS, max 1400px)
         └── qr_code.png         # Scannable QR code pointing to https://cameron-harding.vercel.app/
 ```
 
@@ -63,10 +63,10 @@ cameron_harding/
 
 ### 1. Web Portfolio (`index.html` & `portfolio_standalone.html`)
 - **Primary Hero Portrait**: Updated to `WhatsApp Image 2026-10-07 at 21.48.57 (1).jpeg` (Cameron seated in white tank top, highlighting athletic physique and presence) with responsive dark gradient backdrop.
-- **Top Album Placement**: The newest Harrogate editorial photoshoot photos lead the gallery so casting directors see the newest editorial work immediately.
+- **Top Album Placement**: The 17 newest Leeds Plaza tailored menswear photoshoot photos lead the gallery at positions 1–17 so casting directors see the newest editorial work immediately.
 - **3-Column Grid Structural Integrity**: Resolved a container tag nesting bug by balancing all 3-level closing `</div>` tags across every gallery card, ensuring fluid responsive 3-column flow across mobile, tablet, and desktop without vertical stripping.
 - **100% Clean Photos**: All text overlays, badges, and titles have been removed from the gallery cards for an unobstructed, luxury agency aesthetic (subtle zoom + centered glassmorphic expand icon on hover).
-- **Curated Gallery**: 77 photos categorized into *All*, *Runway & High Fashion*, *Commercial & Lifestyle*, *Fitness & Activewear*, and *Digitals & Polaroids* (2 specific photos removed as requested: `ee7883bd-05f0-49ca-96ca-e936ae1fa78f.jpeg` and `P1053268.jpg`).
+- **Curated Gallery**: 94 photos categorized into *All*, *Runway & High Fashion*, *Commercial & Lifestyle*, *Fitness & Activewear*, and *Digitals & Polaroids*.
 - **Interactive Lightbox Carousel**: Full-screen preview with Previous/Next controls, arrow keys (`←`/`→`/`Esc`), live counter, and raw master downloads. Every card click handler strictly targets its exact image filename.
 - **Unit Measurement Switcher**: Instant interactive toggle between Metric (cm/EU) and Imperial (in/UK).
 - **Official Digital Comp Card**: Working modal with 4-photo composite sheet and `@media print` styling for 1-click PDF/print export.
@@ -78,8 +78,8 @@ cameron_harding/
     3. 📋 **Copy Brief to Clipboard** (1-click copy with toast notification).
 
 ### 2. Standalone Single-File Edition (`portfolio_standalone.html`)
-- Completely self-contained file (32.46 MB).
-- All 80 photos embedded as Base64 data URIs.
+- Completely self-contained file (43.19 MB).
+- All 97 photos embedded as Base64 data URIs.
 - Requires **zero external folders** or active internet connection; can be emailed as an attachment, sent via WhatsApp, or stored on a USB drive.
 
 ### 3. CR80 Credit Card Sized Model Business Card
